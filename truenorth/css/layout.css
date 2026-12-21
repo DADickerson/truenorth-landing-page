@@ -1,0 +1,375 @@
+/* Table of Content
+==================================================
+	#Site Variables
+	#Site Styles
+	#UIKit Styles
+	#Page Styles
+	#Media Queries
+	#Font-Face */
+	
+
+/* #Site Variables
+================================================== */
+:root {
+  --primary: #173A31;
+  --secondary: #9a6843;
+  --light: #F5F5F5;
+  --dark: #030F2B;
+  --white: #ffffff;
+  --text: #163a30;
+  --navigation: #ffffff;
+  
+  --primary-font: 'GothamHTF', 'Arial', sans-serif;
+  --secondary-font: 'DashiellFine', 'New Times Roman', serif;
+}
+
+
+/* #Site Styles
+================================================== */
+*				{ outline:none; }
+html, body		{ color:var(--text); font-size:16px; font-weight:300; font-family:var(--primary-font); line-height:1.5rem; }
+
+.aligncenter 	{ text-align:center; }
+.alignleft		{ text-align:left; }
+.alignright		{ text-align:right; }
+	img.aligncenter { float:none; display:block; margin:0 auto 15px; }
+	img.alignleft	{ float:left; margin-right:15px; }
+	img.alignright	{ float:right; margin-left:15px; }
+
+.w900 			{ font-weight:900; }
+.w800				{ font-weight:800; }
+.w700				{ font-weight:700; }
+.w600				{ font-weight:600; }
+.w500				{ font-weight:500; }
+.w400				{ font-weight:400; }
+.w300				{ font-weight:300; }
+.w200				{ font-weight:200; }
+.w100				{ font-weight:100; }
+
+.font6			{ font-size:0.625em; }
+.font7			{ font-size:0.750em; }
+.font8			{ font-size:0.875em; }
+.font10			{ font-size:1.0em; }
+.font12			{ font-size:1.2em; }
+.font15			{ font-size:1.5em; }
+.font18			{ font-size:1.8em; }
+.font20			{ font-size:2.0em; }
+.font25			{ font-size:2.5em; }
+.font30			{ font-size:3.0em; }
+.font35			{ font-size:3.5em; }
+.font40			{ font-size:4.0em; }
+.font45			{ font-size:4.5em; }
+
+.s1				{ letter-spacing:1px; }
+.s2				{ letter-spacing:2px; }
+.s3				{ letter-spacing:3px; }
+.s4				{ letter-spacing:4px; }
+.s5				{ letter-spacing:5px; }
+.s6				{ letter-spacing:6px; }
+.s7				{ letter-spacing:7px; }
+.s8				{ letter-spacing:8px; }
+
+.lh0			{ line-height:1em; }
+.lh1			{ line-height:1.1em; }
+.lh2			{ line-height:1.2em; }
+.lh3			{ line-height:1.3em; }
+.lh4			{ line-height:1.4em; }
+.lh5			{ line-height:1.5em; }
+.lh8			{ line-height:1.8em; }
+.lh20			{ line-height:2.0em; }
+.lh25			{ line-height:2.5em; }
+
+h1, h2, h3, h4	{ font-family:var(--secondary-font); color:inherit; line-height:1em; font-weight:400; line-height:1em; }
+
+h1				{ font-size:3.000em; line-height:.875em; }
+h2				{ font-size:2.500em; }
+h3				{ font-size:1.425em; font-weight:500; }
+h4				{ font-size:1.000em; font-weight:700; line-height:1em; text-transform:uppercase; font-family:var(--primary-font); }
+h5				{ font-size:0.775em; font-weight:700; line-height:1em; text-transform:uppercase; }
+p				{ font-size:1.00em; font-family:var(--primary-font);}
+
+b, strong, .uk-text-bold	{ font-weight:800; }
+
+a, .uk-link		{ color:var(--primary); }
+	a:hover, .uk-link:hover { color:inherit; text-decoration:underline; }
+
+.font-secondary { font-family:var(--secondary-font); }
+
+/* #UIKit Styles
+================================================== */
+.uk-container-alt	{ padding:0 3%; }
+
+.uk-text-light		{ color:var(--light) !important; }
+.uk-text-dark 		{ color:var(--dark) !important; }
+.uk-text-contrast	{ color:var(--white) !important; }
+
+.uk-background-primary, .uk-section-primary { color:var(--primary); }
+.uk-background-dark, .uk-section-dark { background:var(--dark); color:var(--white) !important; }
+.uk-background-muted, .uk-section-muted { background:var(--light); }
+
+
+/* #Page Styles
+================================================== */
+.hero {}
+
+.logo-footer {width:25%}
+
+.uk-link, a {color: #000000; text-decoration: none; cursor: pointer;}
+
+.pull { margin-top:-150px; }
+
+.button-head{
+	text-decoration: none !important;
+	font-size: 1em !important;
+	font-weight: 800 !important;
+	text-decoration: uppercase !important;
+	border: 2px solid #455D90 !important;
+	border-radius: 12px !important;
+	background-color: #ffffff !important;
+	color: #455D90 !important;
+	padding: none 28px !important;
+}
+.uk-grid {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.web-image {
+	background-image: url(/Volumes/Macintosh HD/Users/Darius/Desktop/Darius Personal Project/images/web-icon.jpeg);
+	background-repeat: no-repeat;
+	width: 100px;
+	height: 20px;
+}
+	
+.button {
+		  background-color: #964;
+		  border: none;
+		  color: rgb(255, 255, 255);
+		  padding: 10px 50px 8px;
+		  text-align: center;
+		  line-height:1em;
+		  text-decoration: none;
+		  display: inline-block;
+		  margin: 4px 2px;
+		  cursor: pointer;
+		  border-radius: 0px;
+		  min-width:125px;
+}
+.button:hover {
+		  background-color:#ffffff;
+		  color: rgb(154, 104, 67);
+		  transition: 0.7s;
+		  text-decoration: none;
+		  border: 2px solid #996842;
+}
+
+.btn {
+		  background-color: #678;
+		  border: none;
+		  color: rgb(255, 255, 255);
+		  line-height:1em;
+		  padding: 10px 50px 8px;
+		  text-align: center;
+		  text-decoration: none;
+		  display: inline-block;
+		  margin: 10px 2px;
+		  cursor: pointer;
+		  border-radius: 0px;
+		  min-width:125px;
+}
+.btn:hover {
+		  background-color:#ffffff;
+		  color: rgb(98, 117, 128);
+		  transition: 0.7s;
+		  text-decoration: none;
+		  border: 2px solid #627580;
+}
+.push-bottom {
+	margin-top: -75px;
+}
+
+.top {
+	margin-top: 35px;
+}
+.remove-top {
+	margin-top: -35px;
+}
+
+.header-btn {
+	margin-bottom: 45px;
+	margin-right: 0%;
+}
+.bottom {
+	margin-bottom: -25px;
+}
+
+.bottom-max {
+	margin-bottom: -75px;
+}
+.left {
+	margin-left: -25%;
+}
+.left-contact {
+	margin-left: -35%;
+}
+
+.right {
+	margin-left: 16%;
+}
+.right-small {
+	margin-left: 10%;
+}
+.right-min {
+	margin-left: 2%;
+}
+
+.logo-right {
+	margin-left: 25%;
+}
+.shift-left-max {
+	margin-left: -50%;
+	margin-top: 15%;
+}
+
+.shift-left {
+	margin-left: -15%;
+	margin-top: 15%;
+}
+.shift-left-contact {
+	margin-left: -8%;
+	margin-top: 10%;
+}
+
+
+.shift-left-min {
+	margin-left: 0%;
+	margin-top: 5%;
+}
+.shift-right {
+	margin-left: 5%;
+}
+
+.left-min {
+	margin-left: -10%;
+}
+.left-min-contact {
+	margin-left: -5%;
+}
+
+.right-min {
+	margin-left: 12%;
+}
+
+.background {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 50%;
+	height: 100%;
+	background-color: pink; 
+}
+
+.contact-box { left:-75px; top:75px; }
+
+/* #Media Queries
+================================================== */
+	@media only screen and (max-width: 1220px) {
+		h1 { font-size:4em; }
+		h2 { font-size:3em; }
+
+	}
+
+	/* Smaller than standard 960 (devices and browsers) */
+	@media only screen and (max-width: 959px) {
+		h1 { font-size:3.50em; }
+		h2 { font-size:2.25em; }
+		
+	}
+
+	/* Tablet Portrait size to standard 960 (devices and browsers) */
+	@media only screen and (min-width: 768px) and (max-width: 959px) {}
+
+	/* All Mobile Sizes (devices and browser) */
+	@media only screen and (max-width: 767px) {
+		h1 { font-size:2.0em; }
+		h2 { font-size:1.8em; }
+
+		.push-bottom {
+			margin-top: 55px;
+			margin-bottom:-30px
+		}
+
+		.logo { width:150px; }
+
+		.uk-text-large { font-size:1rem; }
+
+		.btn, .button { min-width:90px; font-size:.875em; padding:8px 25px 7px; marign:0; }
+		.header-btn { margin-bottom:25px; }
+
+		.pull { margin-top:-75px; }
+		
+		.contact-box { left:0px; top:0px; }
+	}
+
+	/* Mobile Landscape Size to Tablet Portrait (devices and browsers) */
+	@media only screen and (min-width: 480px) and (max-width: 767px) {}
+
+	/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+	@media only screen and (max-width: 479px) {}
+
+
+/* #Font-Face
+================================================== */
+/* 	This is the proper syntax for an @font-face file
+		Just create a "fonts" folder at the root,
+		copy your FontName into code below and remove
+		comment brackets */
+
+@font-face {
+			font-family: 'GothamHTF';
+			src: url('../fonts/GothamHTF-Book.woff2') format('woff2'),
+				url('../fonts/GothamHTF-Book.woff') format('woff');
+			font-weight: 300;
+			font-style: normal;
+		}
+@font-face {
+			font-family: 'GothamHTF';
+			src: url('../fonts/GothamHTF-Medium.woff2') format('woff2'),
+				url('../fonts/GothamHTF-Medium.woff') format('woff');
+			font-weight: 400;
+			font-style: normal;
+		}
+@font-face {
+			font-family: 'DashiellFine';
+			src: url('../fonts/FONTSPRINGDEMO-DashiellFineMediumRegular.woff2') format('woff2'),
+				url('../fonts/FONTSPRINGDEMO-DashiellFineMediumRegular.woff') format('woff');
+			font-weight: 400;
+			font-style: normal;
+		}
+
+/*	@font-face {
+	    font-family: 'FontName';
+	    src: url('../fonts/FontName.eot');
+	    src: url('../fonts/FontName.eot?iefix') format('eot'),
+	         url('../fonts/FontName.woff') format('woff'),
+	         url('../fonts/FontName.ttf') format('truetype'),
+	         url('../fonts/FontName.svg#webfontZam02nTh') format('svg');
+	    font-weight: normal;
+	    font-style: normal; }
+*/
+
+/* #Fixes (static launch page)
+================================================== */
+html, body { overflow-x:hidden; }
+.hero-star { width:100px; left:-50px; }
+.team-names > div { text-align:center; }
+@media only screen and (max-width: 767px) {
+	.hero-star { width:46px; left:-23px; }
+	.hero h1 { font-size:1.6em; padding:0 20px; }
+	.hero .uk-text-large { letter-spacing:2px; }
+	.team-names { font-size:.85em; }
+	.contact-box { height:auto !important; padding:50px 0; }
+	.contact-box > img { display:none; }
+}

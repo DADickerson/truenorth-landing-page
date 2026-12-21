@@ -1,0 +1,168 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "#",
+            "image": {
+                "$img": "images/truenorth-logo.png",
+                "alt": "TrueNorth"
+            },
+            "link": {
+                "$link": {
+                    "title": "Client Portal",
+                    "url": "#"
+                }
+            },
+            "link_2": {
+                "$link": {
+                    "title": "Contact",
+                    "url": "#modal-center"
+                }
+            },
+            "heading": "Contact Us",
+            "text": "<p>4037 Gateway Drive<br />Joplin, MO 64804</p> <p><strong>Phone:</strong><br /><a href=\"tel:417-434-9400\" class=\"uk-link-reset phone-link\">417-434-9400</a></p> <p><strong>Fax:</strong><br />417-434-9405</p> <p><strong>E-mail:</strong><br /><a href=\"mailto:info@findtruenorth.com\" class=\"uk-link-reset email-link\">info@findtruenorth.com</a></p>"
+        },
+        "footer": {
+            "image": {
+                "$img": "images/logo-icon.png",
+                "alt": ""
+            },
+            "text": "<strong>Disclosures</strong>",
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "View Form CRS",
+                            "url": "{{asset:images/TWI-Form-CRS-updated.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "View Form ADV II",
+                            "url": "{{asset:images/TWI-ADV-2A-5.16.2024.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "View Wrap Brochure",
+                            "url": "{{asset:images/TWI-ADV-2A-Wrap-Brochure-5.16.2024.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Privacy Policy",
+                            "url": "{{asset:images/TWI-Privacy-Policy-Notice-12.01.2023.pdf}}"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Website Disclaimer",
+                            "url": "{{asset:images/TrueNorth-Website-Legal-Disclaimer.pdf}}"
+                        }
+                    }
+                }
+            ],
+            "text_2": "BACK TO TOP",
+            "link_url": "#top",
+            "image_2": {
+                "$img": "images/top-arrow.png",
+                "alt": ""
+            }
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Meet the TrueNorth Wealth & Impact team as the next step of our journey begins, together.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero",
+                    "items": [
+                        {
+                            "image": {
+                                "$img": "images/hero-new.jpg",
+                                "alt": ""
+                            },
+                            "image_2": {
+                                "$img": "images/truenorth-star.png",
+                                "alt": ""
+                            },
+                            "text": "WELCOME TO TRUENORTH",
+                            "heading": "The next step of our journey begins, together."
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "words",
+                    "background_image": {
+                        "$img": "images/section-background.png",
+                        "alt": ""
+                    },
+                    "text": "Vowels Stovern began with a mission to create financial plans that would reflect your hopes, values, and goals.",
+                    "text_2": "And now, our new name is a true reflection of that mission—to help you find your passion, your purpose, your TrueNorth."
+                },
+                {
+                    "acf_fc_layout": "words_2",
+                    "heading": "Introducing",
+                    "link_url": "#",
+                    "image": {
+                        "$img": "images/truenorth-logo.png",
+                        "alt": "TrueNorth"
+                    }
+                },
+                {
+                    "acf_fc_layout": "content",
+                    "image": {
+                        "$img": "images/team-photo2.jpg",
+                        "alt": ""
+                    },
+                    "heading": "Your TrueNorth Team",
+                    "text": "Troy Stovern, CFP",
+                    "text_2": "Founding Partner and COO",
+                    "items": [
+                        {
+                            "text": "<strong>Cari Ray</strong><br /> Director of Operations"
+                        },
+                        {
+                            "text": "<strong>Maegan Linden</strong><br /> Director of Client Experience"
+                        }
+                    ],
+                    "text_3": "Bryan Vowels, CFP",
+                    "text_4": ", CFA",
+                    "text_5": "Founding Partner and CEO",
+                    "heading_2": "Do you know where you want to go?",
+                    "link": {
+                        "$link": {
+                            "title": "Do You Know How to Get There?",
+                            "url": "#contact"
+                        }
+                    },
+                    "text_6": "<p>People have long used stars to find their place in the world and to chart their course. TrueNorth is here to help you navigate today’s challenges and move toward tomorrow’s opportunities—to keep you on path and ensure you know what move to make next.</p> <p>As we enter the coming year together, we’re excited to share what we’ve been working on. From a user-friendly website launching in the Spring, to the grand opening of our beautiful new office in the Summer, we continue to invest in you, our clients, to provide you with the best experience possible.</p> <p>Keep your eyes on this space for updates and don’t hesitate to reach out with any questions. We look forward to hearing from you and seeing you in the coming year.</p>"
+                },
+                {
+                    "acf_fc_layout": "split_section",
+                    "embed_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3186.0941419273854!2d-94.4792512!3d37.0075504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87c8637d6fa1d663%3A0x8a58eef8c7c0f149!2s4037%20Gateway%20Dr%2C%20Joplin%2C%20MO%2064804!5e0!3m2!1sen!2sus!4v1715878067284!5m2!1sen!2sus",
+                    "image": {
+                        "$img": "images/truenorth-design.png",
+                        "alt": ""
+                    },
+                    "heading": "Contact Us",
+                    "text": "<p>4037 Gateway Drive<br />Joplin, MO 64804</p> <p><strong>Phone:</strong><br /><a href=\"tel:417-434-9400\" class=\"uk-link-reset phone-link\">417-434-9400</a></p> <p><strong>Fax:</strong><br />417-434-9405</p> <p><strong>E-mail:</strong><br /><a href=\"mailto:info@findtruenorth.com\" class=\"uk-link-reset email-link\">info@findtruenorth.com</a></p>"
+                }
+            ]
+        }
+    }
+}

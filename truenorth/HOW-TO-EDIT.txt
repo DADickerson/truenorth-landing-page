@@ -1,0 +1,12 @@
+TRUENORTH LAUNCH PAGE - HOW TO EDIT
+===================================
+This folder is already plain HTML. Open index.html in any text editor.
+
+- Text: find the words in index.html and change them.
+- Images: replace files in /images (keep the same file name) or change the src="images/..." path.
+- Colors / spacing: css/layout.css. Fixes added in this pass are at the bottom under
+  "#Fixes (static launch page)".
+- Disclosure links (Form CRS, ADV II, Wrap Brochure, Privacy Policy, Website Disclaimer)
+  are in the footer near the bottom of index.html. The Website Disclaimer link points
+  to images/TrueNorth-Website-Legal-Disclaimer.pdf.
+- Originals before these fixes: index-before-fix.html and css/layout-before-fix.css.
