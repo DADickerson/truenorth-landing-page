@@ -17,7 +17,14 @@ defined( 'ABSPATH' ) || exit;
 				<div class="uk-flex-middle">
 					<div class="uk-margin-large-top uk-text-center">
 						<?php if ( get_sub_field( 'text' ) ) : ?><p class="uk-text-large uk-text-uppercase s4 uk-margin-remove" uk-scrollspy="cls: uk-animation-fade; delay: 500"><?php dd_text( 'text' ); ?></p><?php endif; ?>
-						<?php if ( get_sub_field( 'heading' ) ) : ?><h1 class="uk-margin-small-top" uk-scrollspy="cls: uk-animation-fade; delay: 800"><?php dd_text( 'heading' ); ?></h1><?php endif; ?>
+						<?php if ( get_sub_field( 'heading' ) ) : ?><h1 class="uk-margin-small-top" uk-scrollspy="cls: uk-animation-fade; delay: 800"><?php
+							$heading = wp_kses_post( (string) get_sub_field( 'heading' ) );
+							// On phones, start a new line after "journey" (desktop stays on one line).
+							if ( false === stripos( $heading, '<br' ) ) {
+								$heading = preg_replace( '/\bjourney\s+/i', 'journey<br class="uk-hidden@s"> ', $heading, 1 );
+							}
+							echo $heading; // phpcs:ignore WordPress.Security.EscapeOutput -- cleaned by wp_kses_post above.
+							?></h1><?php endif; ?>
 					</div>
 				</div>
 			</div>
