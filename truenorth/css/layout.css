@@ -372,4 +372,12 @@ html, body { overflow-x:hidden; }
 	.team-names { font-size:.85em; }
 	.contact-box { height:auto !important; padding:50px 0; }
 	.contact-box > img { display:none; }
+
+	/* Team names: even 2x2 grid, tops lined up */
+	.team-names.uk-grid { display:grid; grid-template-columns:1fr 1fr; gap:32px 16px; margin-left:0; align-items:start; }
+	.team-names.uk-grid > div { width:auto; padding-left:0; margin-top:0 !important; line-height:1.5; }
 }
+
+/* Contact details: phones turn the fax number into a link; keep it white like the rest */
+.contact-box a, .uk-modal-dialog.uk-text-contrast a { color:inherit; }
+.contact-box a[x-apple-data-detectors], .uk-modal-dialog a[x-apple-data-detectors] { color:inherit !important; text-decoration:none !important; }
