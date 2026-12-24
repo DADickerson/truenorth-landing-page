@@ -367,7 +367,7 @@ html, body { overflow-x:hidden; }
 .team-names > div { text-align:center; }
 @media only screen and (max-width: 767px) {
 	.hero-star { width:46px; left:-23px; }
-	.hero h1 { font-size:1.6em; padding:0 20px; }
+	.hero h1 { font-size:min(1.9em, calc((100vw - 32px) / 13.6)); line-height:1.15; padding:0 16px; }
 	.hero .uk-text-large { letter-spacing:2px; }
 	.team-names { font-size:.85em; }
 	.contact-box { height:auto !important; padding:50px 0; }
